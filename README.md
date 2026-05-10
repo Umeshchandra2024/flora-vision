@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FloraVision — Product Listing Page
 
-## Getting Started
+Pixel-focused **FloraVision** landing page built with **Next.js 14 (App Router)**, **TypeScript**, and **Tailwind CSS**. It mirrors the provided FloraVision Figma reference: dark forest palette, gold accents, glass-style panels, and responsive layouts from mobile (320px) to desktop (1440px+).
 
-First, run the development server:
+## Features
+
+- **Sections:** Navbar (drawer on mobile), hero with featured card, trendy plants, top-selling grid, customer reviews, O₂ feature carousel, footer with newsletter.
+- **Components:** `Navbar`, `HeroBanner`, `PlantCard`, `TrendPlantCard`, `SectionTitle`, `TestimonialCard`, `O2PlantsSection`, `Footer`, `Button`, `Logo`.
+- **A11y:** Semantic landmarks, focus rings, keyboard-friendly controls, descriptive `alt` text on imagery.
+- **Performance:** `next/image` with remote patterns for optimized, responsive photos.
+
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) 18.18 or newer (20 LTS recommended)
+- npm (bundled with Node)
+
+## Setup
+
+```bash
+git clone <your-repo-url>
+cd flora-vision
+npm install
+```
+
+## Run locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+npm start
+```
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push this folder to a **public GitHub** repository.
+2. Import the repo in [Vercel](https://vercel.com/new).
+3. Framework preset: **Next.js**. Root directory: `flora-vision` (if the repo contains only this app, use `.`).
+4. Deploy — no extra environment variables are required.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Alternative: deploy on [Render](https://render.com) using a **Web Service** with build command `npm install && npm run build` and start command `npm start`.
+
+## Project structure
+
+- `src/app/page.tsx` — page composition
+- `src/components/*` — reusable UI
+- `tailwind.config.ts` — FloraVision color tokens and typography
+- `next.config.mjs` — remote image patterns for Unsplash assets
+
+## License
+
+MIT — use freely for portfolios and coursework; replace imagery with your own assets for commercial launches if required by the photographer license.
