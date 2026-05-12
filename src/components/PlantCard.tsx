@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { IconCart } from "./icons";
-import { Button } from "./Button";
 
 export type PlantCardProps = {
   name: string;
@@ -18,35 +17,35 @@ export function PlantCard({
   imageAlt,
 }: PlantCardProps) {
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-3xl glass-panel pb-6 shadow-card transition-transform duration-300 hover:-translate-y-1 hover:border-flora-gold/40 hover:shadow-glow">
-      <div className="relative isolate flex min-h-[240px] items-end justify-center overflow-hidden px-4 pt-8 sm:min-h-[280px]">
+    <article className="group relative flex flex-col">
+      <div className="relative isolate flex h-[300px] items-end justify-center overflow-hidden sm:h-[340px]">
         <div
-          className="pointer-events-none absolute bottom-10 left-1/2 z-0 h-[78%] w-[58%] -translate-x-1/2 rounded-[2rem] bg-gradient-to-b from-white/14 to-transparent opacity-70 blur-[1px] transition-opacity duration-300 group-hover:opacity-90"
+          className="pointer-events-none absolute bottom-0 left-1/2 z-0 h-[72%] w-[64%] -translate-x-1/2 rounded-[2rem] bg-white/[0.07] backdrop-blur-md transition-all duration-300 group-hover:bg-white/[0.12]"
           aria-hidden
         />
         <Image
           src={imageSrc}
           alt={imageAlt}
-          width={420}
-          height={460}
-          className="relative z-10 max-h-[260px] w-auto scale-105 object-contain drop-shadow-xl transition-transform duration-500 group-hover:scale-110 sm:max-h-[300px]"
+          width={520}
+          height={560}
           sizes="(max-width: 768px) 100vw, 33vw"
+          className="relative z-10 h-full w-auto max-w-[80%] object-contain drop-shadow-[0_25px_50px_rgba(0,0,0,0.45)] transition-transform duration-500 group-hover:-translate-y-2"
         />
       </div>
-      <div className="flex flex-1 flex-col gap-3 px-6 pt-2">
-        <h3 className="font-display text-xl font-semibold text-white">{name}</h3>
-        <p className="line-clamp-2 text-sm leading-relaxed text-white/70">
+      <div className="mt-5 flex flex-col gap-2 px-2">
+        <h3 className="font-display text-lg font-semibold text-white">{name}</h3>
+        <p className="line-clamp-2 text-sm leading-relaxed text-white/65">
           {description}
         </p>
-        <div className="mt-auto flex items-center justify-between pt-2">
-          <p className="text-base font-semibold text-flora-gold">{priceLabel}</p>
-          <Button
-            variant="ghost"
-            ariaLabel={`Add ${name} to cart`}
-            className="h-11 w-11 rounded-2xl border border-white/20 p-0 hover:border-flora-gold/60 hover:text-flora-gold"
+        <div className="mt-2 flex items-center justify-between">
+          <p className="text-base font-semibold text-white">{priceLabel}</p>
+          <button
+            type="button"
+            aria-label={`Add ${name} to cart`}
+            className="flex h-11 w-11 items-center justify-center rounded-2xl border border-white/25 text-white transition hover:border-flora-accent hover:text-flora-accent focus-visible:focus-ring"
           >
             <IconCart className="h-5 w-5" />
-          </Button>
+          </button>
         </div>
       </div>
     </article>

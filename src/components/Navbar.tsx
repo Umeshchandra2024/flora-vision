@@ -9,7 +9,7 @@ type NavLink = { label: string; href: string; hasChevron?: boolean };
 const links: NavLink[] = [
   { label: "Home", href: "#top" },
   { label: "Plants Type", href: "#trending", hasChevron: true },
-  { label: "More", href: "#top-selling" },
+  { label: "New", href: "#top-selling" },
   { label: "Contact", href: "#contact" },
 ];
 

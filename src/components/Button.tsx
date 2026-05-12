@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-type ButtonVariant = "primary" | "outline" | "ghost" | "gold";
+type ButtonVariant = "primary" | "outline" | "ghost" | "white";
 
 export type ButtonProps = {
   children: ReactNode;
@@ -19,12 +19,12 @@ const base =
 
 const variants: Record<ButtonVariant, string> = {
   primary:
-    "bg-white text-flora-bg shadow-card hover:bg-flora-mist hover:-translate-y-0.5 active:translate-y-0",
+    "bg-flora-accent text-flora-bg shadow-accent hover:bg-flora-accentMuted hover:-translate-y-0.5 active:translate-y-0",
   outline:
     "border border-white/80 text-white hover:bg-white/10 hover:border-white active:bg-white/15",
   ghost: "text-white hover:bg-white/10",
-  gold:
-    "bg-flora-gold text-flora-bg hover:bg-flora-goldMuted hover:-translate-y-0.5 active:translate-y-0",
+  white:
+    "bg-white text-flora-bg shadow-card hover:bg-flora-mist hover:-translate-y-0.5 active:translate-y-0",
 };
 
 export function Button({

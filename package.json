@@ -2,6 +2,19 @@
   "name": "flora-vision",
   "version": "0.1.0",
   "private": true,
+  "description": "Pixel-focused **FloraVision** landing page built with **Next.js 14 (App Router)**, **TypeScript**, and **Tailwind CSS**. It mirrors the provided FloraVision Figma reference: dark forest palette, gold accents, glass-style panels, and responsive layouts from mobile (320px) to desktop (1440px+).",
+  "homepage": "https://github.com/Umeshchandra2024/flora-vision#readme",
+  "bugs": {
+    "url": "https://github.com/Umeshchandra2024/flora-vision/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Umeshchandra2024/flora-vision.git"
+  },
+  "license": "ISC",
+  "author": "umesh",
+  "type": "commonjs",
+  "main": "index.js",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

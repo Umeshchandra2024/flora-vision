@@ -21,30 +21,30 @@ export function TestimonialCard({
 
   return (
     <figure
-      className={`flex h-full flex-col rounded-3xl glass-panel shadow-card transition-transform duration-300 hover:-translate-y-1 hover:border-flora-gold/30 ${
+      className={`flex h-full flex-col rounded-[1.75rem] border border-white/15 bg-white/[0.06] backdrop-blur-md shadow-card transition-transform duration-300 hover:-translate-y-1 hover:border-white/30 ${
         isCompact ? "gap-3 p-4" : "gap-4 p-6"
       }`}
     >
-      <div className={`flex items-center ${isCompact ? "gap-2.5" : "gap-3"}`}>
+      <div className={`flex items-center ${isCompact ? "gap-3" : "gap-4"}`}>
         <Image
           src={avatarSrc}
           alt={avatarAlt}
           width={56}
           height={56}
-          className={`rounded-full border border-white/15 object-cover ${
+          className={`rounded-full border border-white/20 object-cover ${
             isCompact ? "h-11 w-11" : "h-14 w-14"
           }`}
         />
         <div>
           <figcaption
             className={`font-display font-semibold text-white ${
-              isCompact ? "text-base" : "text-lg"
+              isCompact ? "text-sm" : "text-lg"
             }`}
           >
             {name}
           </figcaption>
           <div
-            className={`flex gap-0.5 text-flora-gold ${isCompact ? "mt-0.5" : "mt-1"}`}
+            className={`flex gap-0.5 text-[#F2B600] ${isCompact ? "mt-0.5" : "mt-1"}`}
             aria-label={`${rating} out of 5 stars`}
           >
             {Array.from({ length: rating }).map((_, i) => (
@@ -56,11 +56,11 @@ export function TestimonialCard({
         </div>
       </div>
       <blockquote
-        className={`leading-relaxed text-white/75 ${
-          isCompact ? "text-xs sm:text-sm" : "text-sm"
+        className={`leading-relaxed text-white/70 ${
+          isCompact ? "text-xs sm:text-[13px]" : "text-sm"
         }`}
       >
-        “{quote}”
+        &ldquo;{quote}&rdquo;
       </blockquote>
     </figure>
   );

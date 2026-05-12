@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --flora-bg: #0b130b;
+  --flora-bg: #060B08;
 }
 
 html {
@@ -16,8 +16,8 @@ body {
 }
 
 ::selection {
-  background: rgba(212, 175, 55, 0.35);
-  color: #fff;
+  background: rgba(159, 232, 112, 0.4);
+  color: #060b08;
 }
 
 @layer utilities {
@@ -26,6 +26,6 @@ body {
   }
 
   .focus-ring {
-    @apply outline-none ring-2 ring-offset-2 ring-offset-flora-bg ring-flora-gold/80 transition-shadow;
+    @apply outline-none ring-2 ring-offset-2 ring-offset-flora-bg ring-flora-accent/80 transition-shadow;
   }
 }
